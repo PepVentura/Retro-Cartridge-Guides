@@ -10,10 +10,11 @@ Repositorio de documentación con las guías paso a paso y las fichas técnicas 
 | **Kirby 64: The Crystal Shards** | Nintendo 64 (N64) | [`Kirby64Ret/Kirby64Recomp`](https://github.com/kirby64ret/kirby64recomp) | [docs/kirby64-recompiled-bazzite.md](docs/kirby64-recompiled-bazzite.md) |
 | **Kirby and the Forgotten Land + Star-Crossed World** | Nintendo Switch 2 | [`mario-ttide/Inhale`](https://github.com/mario-ttide/Inhale) | [docs/inhale-kirby-forgotten-land-bazzite.md](docs/inhale-kirby-forgotten-land-bazzite.md) |
 | **Pokémon Pokopia (Recomp)** | Nintendo Switch 2 | `Dittobyte/Recompia` | [docs/pokopia-recomp-bazzite.md](docs/pokopia-recomp-bazzite.md) |
+| **Return to Castle Wolfenstein** | PC (id Tech 3) | [`iortcw/iortcw`](https://github.com/iortcw/iortcw) | [docs/rtcw-iortcw-bazzite.md](docs/rtcw-iortcw-bazzite.md) |
 
 ## Fichas técnicas y etiquetas de cartuchos
 
-Las fichas de cartuchos residen en [`cartridges/`](cartridges/) siguiendo la numeración alineada con el proyecto `Retro-Cartridge-System` (puedes revisar los nombres exactos de cada ficha dentro de esa carpeta y usar [cartridges/_TEMPLATE.md](cartridges/_TEMPLATE.md) como base para nuevas incorporaciones):
+Las fichas de cartuchos residen en [`cartridges/`](cartridges/) siguiendo la numeración alineada con el proyecto `Retro-Cartridge-System` (por ejemplo, `RCS-005` para *Return to Castle Wolfenstein*; puedes revisar los nombres exactos de cada ficha dentro de esa carpeta y usar [cartridges/_TEMPLATE.md](cartridges/_TEMPLATE.md) como base para nuevas incorporaciones):
 
 * **Plantilla base:** [cartridges/_TEMPLATE.md](cartridges/_TEMPLATE.md)
 * **Directorio de fichas:** [`cartridges/`](cartridges/) (alineado con la numeración de `Retro-Cartridge-System`)
@@ -22,9 +23,9 @@ Las fichas de cartuchos residen en [`cartridges/`](cartridges/) siguiendo la num
 
 Para desplegar cada juego en su propio cartucho USB dentro de `Retro-Cartridge-System`:
 
-1. **Formato del volumen:** Formatea cada unidad en `ext4` o `btrfs` (nativo de Linux) con una etiqueta identificativa sencilla (por ejemplo: `CART_ALADDIN`, `CART_KIRBY64`, `CART_INHALE`, `CART_POKOPIA`). Evita `FAT32` o `NTFS` para conservar permisos de ejecución y evitar límites de 4 GB.
+1. **Formato del volumen:** Formatea cada unidad en `ext4` o `btrfs` (nativo de Linux) con una etiqueta identificativa sencilla (por ejemplo: `CART_ALADDIN`, `CART_KIRBY64`, `CART_INHALE`, `CART_POKOPIA`, `CART_RTCW`). Evita `FAT32` o `NTFS` para conservar permisos de ejecución y evitar límites de 4 GB.
 2. **Despliegue portátil:** Extrae el respaldo `.tar.zst` correspondiente en la raíz del cartucho USB.
-3. **Configuración en Steam (Modo Juego):** Añade el binario, lanzador o AppImage como *Juego que no es de Steam* y verifica que la **Carpeta de inicio** (*Start In*) apunte al directorio donde residen el ejecutable y sus archivos de datos (`cart.dat` en *Aladdin*; `NK4E.z64` en *Kirby 64*).
+3. **Configuración en Steam (Modo Juego):** Añade el binario, lanzador o AppImage como *Juego que no es de Steam* y verifica que la **Carpeta de inicio** (*Start In*) apunte al directorio donde residen el ejecutable y sus archivos de datos (`cart.dat` en *Aladdin*; `NK4E.z64` en *Kirby 64*; `main/` en *Return to Castle Wolfenstein*).
 
 ## Notas legales
 
