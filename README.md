@@ -1,5 +1,7 @@
 # Retro Cartridge Guides — Guías y Fichas de Cartuchos para Ports Nativos en Bazzite
 
+![Retro Cartridge Guides — ports y recompilaciones para PC en Bazzite](assets/retro-cartridge-guides-banner.svg)
+
 Repositorio de documentación con las guías paso a paso y las fichas técnicas de cartuchos para compilar, preparar, empaquetar en `.tar.zst` y desplegar en **Bazzite OS** (Steam Game Mode y cartuchos USB externos) los ports nativos y recompilaciones estáticas compatibles con el proyecto [Retro-Cartridge-System](https://github.com/PepVentura/Retro-Cartridge-System).
 
 ## Índice de guías de compilación e instalación

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a131e"/><stop offset=".55" stop-color="#111c2a"/><stop offset="1" stop-color="#09121c"/></linearGradient>
+ <radialGradient id="halo" cx="75%" cy="47%" r="58%"><stop offset="0" stop-color="#1377a4" stop-opacity=".46"/><stop offset="1" stop-color="#1377a4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#a9b5bf"/><stop offset=".48" stop-color="#697783"/><stop offset="1" stop-color="#303944"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#283541"/><stop offset="1" stop-color="#0b1119"/></linearGradient>
+ <linearGradient id="cart" x1="0" y1="0" x2="1" y2=".4"><stop offset="0" stop-color="#596773"/><stop offset=".5" stop-color="#303d49"/><stop offset="1" stop-color="#1e2b36"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="17"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38627d" stroke-width=".6" opacity=".26"/></pattern>
+ </defs>
+ <rect width="1600" height="520" fill="url(#bg)"/>
+ <rect width="1600" height="520" fill="url(#grid)"/>
+ <rect width="1600" height="520" fill="url(#halo)"/>
+ <path d="M0 470 H1600" stroke="#1c5472" stroke-width="2" opacity=".7"/>
+ <path d="M0 474 H1600" stroke="#00aaff" stroke-width="2" opacity=".42"/>
+ <rect x="75" y="72" width="9" height="58" rx="4.5" fill="#21bcff"/>
+ <text x="109" y="94" font-family="Inter,Arial,sans-serif" font-size="21" fill="#a7c6d9" letter-spacing="7">THE RCS COLLECTION</text>
+ <text x="72" y="208" font-family="Inter,Arial,sans-serif" font-size="69" font-weight="800" letter-spacing="-2.5" fill="#f2f7fc">RETRO CARTRIDGE</text>
+ <text x="74" y="282" font-family="Inter,Arial,sans-serif" font-size="77" font-weight="800" letter-spacing="-2" fill="#36b9ff">GUIDES</text>
+ <rect x="76" y="320" width="520" height="2" fill="#2b6683"/>
+ <text x="75" y="366" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="500" fill="#cfdae3">Ports y recompilaciones para PC</text>
+ <text x="76" y="400" font-family="Inter,Arial,sans-serif" font-size="24" fill="#9fb6c9">Guías de instalación · Bazzite · Cartuchos USB</text>
+ <g font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">
+   <rect x="76" y="434" width="137" height="35" rx="17" fill="#18384d" stroke="#2c6988"/>
+   <text x="144" y="457" text-anchor="middle" fill="#66caff">BAZZITE</text>
+   <rect x="227" y="434" width="178" height="35" rx="17" fill="#18384d" stroke="#2c6988"/>
+   <text x="316" y="457" text-anchor="middle" fill="#66caff">PC NATIVE</text>
+   <rect x="419" y="434" width="169" height="35" rx="17" fill="#18384d" stroke="#2c6988"/>
+   <text x="503" y="457" text-anchor="middle" fill="#66caff">RCS SYSTEM</text>
+ </g>
+ <g transform="translate(758,0)">
+   <ellipse cx="435" cy="422" rx="369" ry="48" fill="#00acff" opacity=".16" filter="url(#blur)"/>
+   <g transform="translate(84,91)">
+    <g transform="translate(36,-12) rotate(-8 52 120)">
+      <rect x="0" y="0" width="112" height="207" rx="9" fill="url(#cart)" stroke="#83909b" stroke-width="3"/>
+      <rect x="9" y="22" width="94" height="105" rx="4" fill="#101b2a" stroke="#5286a6"/>
+      <rect x="15" y="28" width="82" height="5" fill="#00aaff"/>
+      <text x="56" y="54" fill="#c7d5e0" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="13">RCS-001</text>
+      <text x="56" y="83" fill="#50c6ff" text-anchor="middle" font-family="Inter,Arial" font-size="17" font-weight="700">ALADDIN</text>
+      <path d="M20 110 L90 110" stroke="#41748f"/>
+      <rect x="27" y="179" width="58" height="9" rx="2" fill="#0a1119"/>
+    </g>
+    <g transform="translate(144,-22) rotate(-4 52 120)">
+      <rect x="0" y="0" width="112" height="207" rx="9" fill="url(#cart)" stroke="#83909b" stroke-width="3"/>
+      <rect x="9" y="22" width="94" height="105" rx="4" fill="#101b2a" stroke="#5286a6"/>
+      <rect x="15" y="28" width="82" height="5" fill="#00aaff"/>
+      <text x="56" y="54" fill="#c7d5e0" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="13">RCS-002</text>
+      <text x="56" y="83" fill="#50c6ff" text-anchor="middle" font-family="Inter,Arial" font-size="16" font-weight="700">KIRBY 64</text>
+      <rect x="27" y="179" width="58" height="9" rx="2" fill="#0a1119"/>
+    </g>
+    <g transform="translate(252,-30)">
+      <rect x="0" y="0" width="112" height="207" rx="9" fill="url(#cart)" stroke="#83909b" stroke-width="3"/>
+      <rect x="9" y="22" width="94" height="105" rx="4" fill="#101b2a" stroke="#5286a6"/>
+      <rect x="15" y="28" width="82" height="5" fill="#00aaff"/>
+      <text x="56" y="54" fill="#c7d5e0" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="13">RCS-003</text>
+      <text x="56" y="83" fill="#50c6ff" text-anchor="middle" font-family="Inter,Arial" font-size="16" font-weight="700">INHALE</text>
+      <rect x="27" y="179" width="58" height="9" rx="2" fill="#0a1119"/>
+    </g>
+    <g transform="translate(360,-22) rotate(4 52 120)">
+      <rect x="0" y="0" width="112" height="207" rx="9" fill="url(#cart)" stroke="#83909b" stroke-width="3"/>
+      <rect x="9" y="22" width="94" height="105" rx="4" fill="#101b2a" stroke="#5286a6"/>
+      <rect x="15" y="28" width="82" height="5" fill="#00aaff"/>
+      <text x="56" y="54" fill="#c7d5e0" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="13">RCS-004</text>
+      <text x="56" y="83" fill="#50c6ff" text-anchor="middle" font-family="Inter,Arial" font-size="15" font-weight="700">POKOPIA</text>
+      <rect x="27" y="179" width="58" height="9" rx="2" fill="#0a1119"/>
+    </g>
+    <g transform="translate(468,-12) rotate(8 52 120)">
+      <rect x="0" y="0" width="112" height="207" rx="9" fill="url(#cart)" stroke="#83909b" stroke-width="3"/>
+      <rect x="9" y="22" width="94" height="105" rx="4" fill="#101b2a" stroke="#5286a6"/>
+      <rect x="15" y="28" width="82" height="5" fill="#00aaff"/>
+      <text x="56" y="54" fill="#c7d5e0" text-anchor="middle" font-family="Inter,Arial" font-weight="700" font-size="13">RCS-005</text>
+      <text x="56" y="83" fill="#50c6ff" text-anchor="middle" font-family="Inter,Arial" font-size="17" font-weight="700">RTCW</text>
+      <rect x="27" y="179" width="58" height="9" rx="2" fill="#0a1119"/>
+    </g>
+   </g>
+   <path d="M43 280 L659 280 714 322 682 419 21 419 -7 349Z" fill="#131d27" stroke="#7a8a99" stroke-width="3"/>
+   <path d="M50 279 L660 279 699 314 674 355 24 355 -1 323Z" fill="url(#metal)" stroke="#b6c4cf" stroke-width="2"/>
+   <path d="M31 358 H674 L683 406 H19Z" fill="url(#edge)" stroke="#3d5768" stroke-width="2"/>
+   <rect x="184" y="366" width="338" height="32" rx="6" fill="#031019" stroke="#18678f" stroke-width="2"/>
+   <text x="206" y="387" font-family="monospace" font-size="18" fill="#46c7ff">RCS  //  PORTS READY</text>
+   <rect x="555" y="368" width="92" height="28" rx="5" fill="#0c1621" stroke="#5d6875"/>
+   <text x="601" y="386" text-anchor="middle" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#bccad6">EJECT</text>
+   <circle cx="98" cy="373" r="24" fill="#272f37" stroke="#abb5bf" stroke-width="2"/>
+   <circle cx="98" cy="373" r="13" fill="none" stroke="#7c9aab" stroke-width="3"/>
+   <path d="M91 381 L106 365" stroke="#b4cbd8" stroke-width="4" stroke-linecap="round"/>
+   <path d="M26 413 H677" stroke="#00abff" stroke-width="13" opacity=".46" filter="url(#glow)"/>
+   <path d="M26 413 H677" stroke="#1abcff" stroke-width="5"/>
+ </g>
+</svg>
