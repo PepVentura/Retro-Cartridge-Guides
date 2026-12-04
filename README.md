@@ -12,7 +12,7 @@ Repositorio de documentación con las guías paso a paso y las fichas técnicas 
 | **Kirby 64: The Crystal Shards** | Nintendo 64 (N64) | [`Kirby64Ret/Kirby64Recomp`](https://github.com/kirby64ret/kirby64recomp) | [docs/kirby64-recompiled-bazzite.md](docs/kirby64-recompiled-bazzite.md) |
 | **Kirby and the Forgotten Land + Star-Crossed World** | Nintendo Switch 2 | [`mario-ttide/Inhale`](https://github.com/mario-ttide/Inhale) | [docs/inhale-kirby-forgotten-land-bazzite.md](docs/inhale-kirby-forgotten-land-bazzite.md) |
 | **Pokémon Pokopia (Recomp)** | Nintendo Switch 2 | `Dittobyte/Recompia` | [docs/pokopia-recomp-bazzite.md](docs/pokopia-recomp-bazzite.md) |
-| **Return to Castle Wolfenstein** | PC (id Tech 3) | [`iortcw/iortcw`](https://github.com/iortcw/iortcw) | [docs/rtcw-iortcw-bazzite.md](docs/rtcw-iortcw-bazzite.md) |
+| **Return to Castle Wolfenstein** | PC (id Tech 3) | [`iortcw/iortcw`](https://github.com/iortcw/iortcw) | [docs/gu_a_rtcw_iortcw_en_bazzite.md](docs/gu_a_rtcw_iortcw_en_bazzite.md) |
 
 ## Fichas técnicas y etiquetas de cartuchos
 
