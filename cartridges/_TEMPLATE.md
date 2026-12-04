@@ -1,13 +1,13 @@
 # Ficha de Cartucho: `[NOMBRE DEL JUEGO]`
 
-> **Etiqueta física / serigrafía:** `[ID-CARTUCHO] — [TÍTULO CORTO]`  
+> **Etiqueta física / serigrafía:** `RCS-XXX — [TÍTULO CORTO]`  
 > **Guía de referencia:** `../docs/[nombre-de-guia].md`
 
 ## 1. Identificación y hardware del cartucho
 
 | Campo | Valor |
 | :--- | :--- |
-| **ID de cartucho** | `CART-XX` |
+| **ID de cartucho** | `RCS-XXX` |
 | **Etiqueta de volumen Linux** | `CART_[NOMBRE]` |
 | **Sistema de archivos** | `ext4` / `btrfs` |
 | **Tipo de unidad** | Pendrive USB 3.2 (32 GB) / SSD M.2 + adaptador USB |
