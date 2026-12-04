@@ -1,13 +1,13 @@
 # Ficha de Cartucho: Disney's Aladdin (Remastered)
 
-> **Etiqueta física / serigrafía:** `CART-01 — ALADDIN (SNES)`  
+> **Etiqueta física / serigrafía:** `RCS-001 — ALADDIN (SNES)`  
 > **Guía de referencia:** `../docs/aladdin-remastered-bazzite.md`
 
 ## 1. Identificación y hardware del cartucho
 
 | Campo | Valor |
 | :--- | :--- |
-| **ID de cartucho** | `CART-01` |
+| **ID de cartucho** | `RCS-001` |
 | **Etiqueta de volumen Linux** | `CART_ALADDIN` |
 | **Sistema de archivos** | `ext4` / `btrfs` |
 | **Tipo de unidad** | Pendrive USB 3.2 (32 GB) |
