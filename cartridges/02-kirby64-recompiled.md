@@ -1,13 +1,13 @@
 # Ficha de Cartucho: Kirby 64: The Crystal Shards (Recompiled)
 
-> **Etiqueta física / serigrafía:** `CART-02 — KIRBY 64 (N64)`  
+> **Etiqueta física / serigrafía:** `RCS-002 — KIRBY 64 (N64)`  
 > **Guía de referencia:** `../docs/kirby64-recompiled-bazzite.md`
 
 ## 1. Identificación y hardware del cartucho
 
 | Campo | Valor |
 | :--- | :--- |
-| **ID de cartucho** | `CART-02` |
+| **ID de cartucho** | `RCS-002` |
 | **Etiqueta de volumen Linux** | `CART_KIRBY64` |
 | **Sistema de archivos** | `ext4` / `btrfs` |
 | **Tipo de unidad** | Pendrive USB 3.2 (32 GB) |

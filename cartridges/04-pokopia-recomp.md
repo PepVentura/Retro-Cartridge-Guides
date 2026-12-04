@@ -1,13 +1,13 @@
 # Ficha de Cartucho: Pokémon Pokopia Recomp
 
-> **Etiqueta física / serigrafía:** `CART-04 — POKEMON POKOPIA (SWITCH 2)`  
+> **Etiqueta física / serigrafía:** `RCS-004 — POKEMON POKOPIA (SWITCH 2)`  
 > **Guía de referencia:** `../docs/pokopia-recomp-bazzite.md`
 
 ## 1. Identificación y hardware del cartucho
 
 | Campo | Valor |
 | :--- | :--- |
-| **ID de cartucho** | `CART-04` |
+| **ID de cartucho** | `RCS-004` |
 | **Etiqueta de volumen Linux** | `CART_POKOPIA` |
 | **Sistema de archivos** | `ext4` / `btrfs` |
 | **Tipo de unidad** | Pendrive USB 3.2 rápido / SSD externo |
