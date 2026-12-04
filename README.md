@@ -13,13 +13,10 @@ Repositorio de documentación con las guías paso a paso y las fichas técnicas 
 
 ## Fichas técnicas y etiquetas de cartuchos
 
-Para documentar cada cartucho físico/USB y su configuración en el sistema, consulta la plantilla y las fichas en [`cartridges/`](cartridges/):
+Las fichas de cartuchos residen en [`cartridges/`](cartridges/) siguiendo la numeración alineada con el proyecto `Retro-Cartridge-System` (puedes revisar los nombres exactos de cada ficha dentro de esa carpeta y usar [cartridges/_TEMPLATE.md](cartridges/_TEMPLATE.md) como base para nuevas incorporaciones):
 
 * **Plantilla base:** [cartridges/_TEMPLATE.md](cartridges/_TEMPLATE.md)
-* **Cartucho 01 — Aladdin Remastered:** [cartridges/01-aladdin-remastered.md](cartridges/01-aladdin-remastered.md)
-* **Cartucho 02 — Kirby 64 Recompiled:** [cartridges/02-kirby64-recompiled.md](cartridges/02-kirby64-recompiled.md)
-* **Cartucho 03 — Inhale (Kirby and the Forgotten Land):** [cartridges/03-inhale-kirby-forgotten-land.md](cartridges/03-inhale-kirby-forgotten-land.md)
-* **Cartucho 04 — Pokémon Pokopia Recomp:** [cartridges/04-pokopia-recomp.md](cartridges/04-pokopia-recomp.md)
+* **Directorio de fichas:** [`cartridges/`](cartridges/) (alineado con la numeración de `Retro-Cartridge-System`)
 
 ## Uso con cartuchos USB externos
 
