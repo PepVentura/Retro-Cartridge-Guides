@@ -1,13 +1,13 @@
 # Ficha de Cartucho: Kirby and the Forgotten Land + Star-Crossed World (Inhale)
 
-> **Etiqueta física / serigrafía:** `CART-03 — KIRBY SWITCH 2 (INHALE)`  
+> **Etiqueta física / serigrafía:** `RCS-003 — KIRBY SWITCH 2 (INHALE)`  
 > **Guía de referencia:** `../docs/inhale-kirby-forgotten-land-bazzite.md`
 
 ## 1. Identificación y hardware del cartucho
 
 | Campo | Valor |
 | :--- | :--- |
-| **ID de cartucho** | `CART-03` |
+| **ID de cartucho** | `RCS-003` |
 | **Etiqueta de volumen Linux** | `CART_INHALE` |
 | **Sistema de archivos** | `ext4` / `btrfs` |
 | **Tipo de unidad** | Pendrive USB 3.2 rápido (32 GB o superior) |
