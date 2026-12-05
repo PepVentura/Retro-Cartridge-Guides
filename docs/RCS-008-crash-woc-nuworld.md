@@ -72,7 +72,8 @@ Reúne en una carpeta de trabajo limpia el binario `./NuWorld` resultante y los 
 ```bash
 mkdir -p ~/juegos-nativos/crash-woc-nuworld
 # Copia el binario NuWorld compilado/extraído y los archivos requeridos de su directorio de salida
-cp -r <ruta-de-salida-del-build>/* ~/juegos-nativos/crash-woc-nuworld/
+# Sustituye la ruta de ejemplo por el directorio real de salida antes de ejecutar.
+# cp -a /ruta/real/de/salida/. ~/juegos-nativos/crash-woc-nuworld/
 chmod +x ~/juegos-nativos/crash-woc-nuworld/NuWorld
 ```
 
@@ -99,6 +100,8 @@ Durante la prueba inicial, revisa y ajusta los siguientes puntos:
 
 ## 5. Paso 4: Empaquetar en `.tar.zst` e instalar en el cartucho USB `ext4`
 
+En los comandos siguientes, sustituye la ruta de montaje por la real (se usa `$USER` como ejemplo); comprueba que la unidad está montada antes de extraer. No ejecutes los ejemplos sin adaptar las rutas.
+
 Una vez validado que el juego funciona y responde correctamente, genera el paquete comprimido `.tar.zst` y despliégalo en tu unidad USB 3.2 formateada en `ext4` (por ejemplo, con etiqueta `CART_CRASH_WOC`):
 
 ```bash
@@ -109,10 +112,10 @@ tar --zstd -cf ~/juegos-nativos/RCS-008-crash-woc-nuworld-bazzite.tar.zst -C ~/j
 tar -tf ~/juegos-nativos/RCS-008-crash-woc-nuworld-bazzite.tar.zst
 
 # 3. Extraer el paquete en el cartucho USB 3.2 (ext4)
-tar --zstd -xf ~/juegos-nativos/RCS-008-crash-woc-nuworld-bazzite.tar.zst -C /run/media/<usuario>/CART_CRASH_WOC/
+tar --zstd -xf ~/juegos-nativos/RCS-008-crash-woc-nuworld-bazzite.tar.zst -C /run/media/$USER/CART_CRASH_WOC/
 
 # 4. Asegurar permisos de ejecución en el binario dentro del cartucho
-chmod +x /run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld/NuWorld
+chmod +x /run/media/$USER/CART_CRASH_WOC/crash-woc-nuworld/NuWorld
 ```
 
 ---
@@ -122,13 +125,13 @@ chmod +x /run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld/NuWorld
 Con el cartucho `CART_CRASH_WOC` montado en Bazzite, añade el ejecutable a Steam y comprueba que arranca y funciona directamente desde la unidad `ext4`:
 
 1. En el **Modo Escritorio**, abre Steam y selecciona **Productos > Añadir un producto que no es de Steam a mi biblioteca...**
-2. Elige `/run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld/NuWorld`.
+2. Elige `/run/media/$USER/CART_CRASH_WOC/crash-woc-nuworld/NuWorld`.
 3. Abre **Propiedades** de la entrada creada y configura:
-   * **Destino:** `/run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld/NuWorld`
-   * **Carpeta de inicio (*Start In*):** `/run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld`
+   * **Destino:** `/run/media/$USER/CART_CRASH_WOC/crash-woc-nuworld/NuWorld`
+   * **Carpeta de inicio (*Start In*):** `/run/media/$USER/CART_CRASH_WOC/crash-woc-nuworld`
    * **Opciones de lanzamiento (opcional):** si prefieres aislar `settings.toml`, partidas, capturas y `nuworld.log` dentro del propio cartucho en lugar de `~/.local/share/crashwoc-nuworld/`, añade:
      ```bash
-     XDG_DATA_HOME=/run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld/.xdg_data %command%
+     XDG_DATA_HOME=/run/media/$USER/CART_CRASH_WOC/crash-woc-nuworld/.xdg_data %command%
      ```
 4. *(Opcional)* Configura las carátulas y artes en Steam con **SteamGridDB** (Decky Loader).
 5. Pasa al **Modo Juego**, lanza el juego desde el cartucho y verifica que arranca limpio, mantiene el mapeo del mando y guarda sin incidencias.
