@@ -2,7 +2,7 @@
 
 > **Etiqueta física / serigrafía:** `RCS-005 — RTCW (PC / id Tech 3)`
 >
-> **Guía de referencia:** `../docs/rtcw-iortcw-bazzite.md`
+> **Guía de referencia:** `../docs/gu_a_rtcw_iortcw_en_bazzite.md`
 
 ## 1. Identificación y hardware del cartucho
 
