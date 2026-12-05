@@ -13,8 +13,8 @@ Repositorio de documentación con las guías paso a paso y las fichas técnicas 
 | **Kirby and the Forgotten Land + Star-Crossed World** | Nintendo Switch 2 | [`mario-ttide/Inhale`](https://github.com/mario-ttide/Inhale) | [docs/inhale-kirby-forgotten-land-bazzite.md](docs/inhale-kirby-forgotten-land-bazzite.md) |
 | **Pokémon Pokopia (Recomp)** | Nintendo Switch 2 | `Dittobyte/Recompia` | [docs/pokopia-recomp-bazzite.md](docs/pokopia-recomp-bazzite.md) |
 | **Return to Castle Wolfenstein** | PC (id Tech 3) | [`iortcw/iortcw`](https://github.com/iortcw/iortcw) | [docs/gu_a_rtcw_iortcw_en_bazzite.md](docs/gu_a_rtcw_iortcw_en_bazzite.md) |
-| **Mario Kart 64 (`RCS-006`)** | Nintendo 64 (N64) | *SpaghettiKart* | Soporta *mods* y texturas HD `.o2r` en `mods/`, renderizado Vulkan y filtrado anisotrópico. |
-| **Spyro the Dragon (`RCS-007`)** | PlayStation (PS1) | *OpenPete* (`AppImage` x86-64) | Disco NTSC-U (`SCUS-94228`), panorámico *Hor+*, ajustes Vulkan y reemplazos PNG/WAV. |
+| **Mario Kart 64 (`RCS-006`)** | Nintendo 64 (N64) | *SpaghettiKart* | [Guía de Mario Kart 64](docs/mario-kart-64-bazzite.md). Soporta *mods* y texturas HD `.o2r` en `mods/`, renderizado Vulkan y filtrado anisotrópico. |
+| **Spyro the Dragon (`RCS-007`)** | PlayStation (PS1) | *OpenPete* (`AppImage` x86-64) | [Guía de Spyro](docs/spyro-the-dragon-bazzite.md). Disco NTSC-U (`SCUS-94228`), panorámico *Hor+*, ajustes Vulkan y reemplazos PNG/WAV. |
 | **Crash Bandicoot: The Wrath of Cortex (`RCS-008`)** | PlayStation 2 (PS2) | [`denzi-gh/crashwoc-nuworld`](https://github.com/denzi-gh/crashwoc-nuworld) (*NuWorld*, SDL3 / OpenGL 3.3+) | [docs/RCS-008-crash-woc-nuworld.md](docs/RCS-008-crash-woc-nuworld.md) |
 
 ## Fichas técnicas y etiquetas de cartuchos

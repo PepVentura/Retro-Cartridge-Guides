@@ -22,13 +22,13 @@
 | **Plataforma original** | `PlayStation 2 (2001)` |
 | **Proyecto / repositorio** | `https://github.com/denzi-gh/crashwoc-nuworld` (*NuWorld*, SDL3 / OpenGL 3.3+) |
 | **Versión / commit / release** | `BETA (compilado en Distrobox)` |
-| **Archivo de respaldo** | `RCS-008-CrashWOC-NuWorld.tar.zst` |
+| **Archivo de respaldo** | `RCS-008-crash-woc-nuworld-bazzite.tar.zst` |
 
 ## 3. Ruta de ejecución y Steam (Modo Juego)
 
 * **Ruta de montaje en Bazzite:** `/run/media/<usuario>/CART_CRASH_WOC/`
 * **Ejecutable / AppImage:** `./NuWorld`
-* **Carpeta de inicio (*Start In*) en Steam:** `/run/media/<usuario>/CART_CRASH_WOC/<carpeta-del-juego>`
+* **Carpeta de inicio (*Start In*) en Steam:** `/run/media/<usuario>/CART_CRASH_WOC/crash-woc-nuworld`
 * **Ruta de partidas / caché:** `~/.local/share/crashwoc-nuworld/` (`$XDG_DATA_HOME`, incluye `settings.toml`, partidas, capturas y `nuworld.log`)
 
 ## 4. Notas de uso y observaciones

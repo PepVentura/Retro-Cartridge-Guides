@@ -132,6 +132,8 @@ Dado que un pack de texturas HD completo puede ocupar entre 300 MB y 1,2 GB adic
 
 ### A. Formatear el pendrive en `ext4` (solo la primera vez)
 
+> **Advertencia: el formateo elimina todos los datos de la partición seleccionada.** Haz una copia de seguridad, comprueba modelo, capacidad y ruta con `lsblk -o NAME,SIZE,MODEL,TRAN,FSTYPE,LABEL,MOUNTPOINTS` y no continúes si tienes dudas. No formatees una unidad que ya esté preparada.
+
 Identifica tu pendrive con `lsblk` (sustituye `/dev/sdX1` por su partición real), formatéalo con la etiqueta `CART_MK64` y asígnalo a tu usuario:
 
 ```bash

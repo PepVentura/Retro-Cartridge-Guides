@@ -65,6 +65,8 @@ tar --zstd -cf ~/juegos-nativos/openpete-spyro-bazzite.tar.zst -C ~/juegos-nativ
 
 ### A. Formatear el pendrive en `ext4` (solo la primera vez)
 
+> **Advertencia: el formateo elimina todos los datos de la partición seleccionada.** Haz una copia de seguridad, comprueba modelo, capacidad y ruta con `lsblk -o NAME,SIZE,MODEL,TRAN,FSTYPE,LABEL,MOUNTPOINTS` y no continúes si tienes dudas. No formatees una unidad que ya esté preparada.
+
 Identifica tu pendrive con `lsblk` (sustituye `/dev/sdX1` por su partición real), formatéalo con la etiqueta `CART_SPYRO` y asígnalo a tu usuario:
 
 ```bash
