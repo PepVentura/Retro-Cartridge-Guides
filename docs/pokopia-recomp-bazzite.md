@@ -112,4 +112,12 @@ cd software
 python3 rcs_v02.py check --root "/run/media/$USER/CART_POKOPIA"
 python3 rcs_v031.py authorize --root "/run/media/$USER/CART_POKOPIA" --trust-cartridge
 ```
-Autorizar únicamente binarios propios y de confianza. READY indica validación estructural. La detección, retirada y reinserción ya se probaron con el manifiesto anterior PENDING; lanzamiento automático y Gaming Mode pendientes de prueba con el perfil nuevo. Cerrar el juego y salir de cualquier terminal situada en el cartucho antes de desmontar desde Dolphin. No retirar si está ocupado. Expulsión integrada v0.5.1 y coexistencia con SteamMachine pendientes de validación.
+Autorizar únicamente binarios propios y de confianza. READY indica validación estructural. La detección, retirada y reinserción ya se probaron con el manifiesto anterior PENDING; lanzamiento automático y Gaming Mode verificados posteriormente (véase sección 7). Cerrar el juego y salir de cualquier terminal situada en el cartucho antes de desmontar desde Dolphin. No retirar si está ocupado. Expulsión integrada v0.5.1 y coexistencia con SteamMachine pendientes de validación.
+
+## 7. Validación Gaming Mode — v0.5.3
+
+Prueba del 6 de diciembre de 2026 en Bazzite, cartucho provisional ext4 CART_POKOPIA, Recompia 0.16.0. El monitor independiente de la sesión conservó PID 44738 durante el cambio KDE/Gaming Mode y regreso. A las 23:24:46 CET detectó el cartucho y emitió READY; seleccionó Steam a las 23:24:49, RUNNING a las 23:24:50 y RETURNED 0 a las 23:25:44. Lanzamiento automático confirmado por el usuario, aproximadamente 4,37 s desde detección hasta RUNNING; 53,36 s de ejecución registrada. El lanzamiento automático KDE también terminó con código 0 en la prueba anterior.
+
+Usar el acceso directo RCS Launcher ya configurado en Steam, sin forzar Proton para el puente Python. Consultar [procedimiento de actualización del sistema](https://github.com/PepVentura/Retro-Cartridge-System/blob/main/software/V053.md) una vez fusionada la v0.5.3. Insertar el cartucho después de iniciar el monitor y estabilizar Gaming Mode; no cambiar de sesión con el juego abierto.
+
+Pendientes: verificar el instalador definitivo, reinicio completo, imagen/audio/mando y guardado en Gaming Mode, escritura efectiva en save/ mediante hashes o fechas, portabilidad entre equipos y expulsión integrada con coexistencia SteamMachine. Persistencia en el mismo equipo ya confirmada en pruebas anteriores. El pendrive es provisional, no SSD definitivo. READY no certifica todos los datos del juego. No se distribuyen archivos comerciales.
