@@ -68,3 +68,48 @@ tar --zstd -xf ~/juegos-nativos/respaldos/pokopia-recomp-bazzite.tar.zst -C ~/ju
 ```
 
 *(Conserva siempre a salvo tu copia original del juego y tus partidas guardadas antes de borrar carpetas de trabajo.)*
+
+
+## 6. Cartucho RCS-004 — integración v0.5.2
+
+Configuración probada el 6 de diciembre de 2026 en Bazzite: pendrive de 64 GB nominales, ext4, etiqueta CART_POKOPIA, 20 GiB ocupados aproximadamente. Conservar la carpeta preparada completa, permisos y archivos ocultos. No renombrar la versión validada.
+
+```text
+CART_POKOPIA/
+  cartridge.json
+  PokopiaRecomp-0.16.0/
+    pkp
+    libpkp_rt.so
+    PokopiaLauncher.AppImage
+    save/
+    shader_cache/
+    nup_dump/
+    assets/
+    fonts/
+    tools/
+    build/
+    modtopia/
+    licenses/
+```
+
+Con el monitor RCS detenido y el juego cerrado, probar:
+```bash
+cd "/run/media/$USER/CART_POKOPIA/PokopiaRecomp-0.16.0"
+./pkp
+echo $?
+ldd ./pkp
+cd ~
+```
+El usuario confirmó ejecución directa sin Proton, imagen, sonido, mando, salida 0 y persistencia de progreso tras desmontar y reinsertar. ldd resolvió libpkp_rt.so desde el cartucho y las demás dependencias listadas desde Bazzite. Proton puede seguir siendo necesario para la preparación de otras versiones. La escritura efectiva en save/ y la portabilidad entre equipos no están demostradas por esta prueba.
+
+Una vez incorporada v0.5.2 a main de Retro-Cartridge-System, actualizar el repositorio local, detener el monitor y copiar el manifiesto actualizado (respaldar el anterior fuera del cartucho antes de aceptar la sustitución):
+```bash
+cd ~/Retro-Cartridge-System
+git pull
+systemctl --user stop rcs-monitor.service
+cp -i examples/v02/RCS-004/cartridge.json "/run/media/$USER/CART_POKOPIA/"
+cd software
+python3 rcs_v02.py check --root "/run/media/$USER/CART_POKOPIA"
+python3 rcs_v031.py authorize --root "/run/media/$USER/CART_POKOPIA" --trust-cartridge
+```
+Autorizar únicamente binarios propios y de confianza. READY indica validación estructural. La detección, retirada y reinserción ya se probaron con el manifiesto anterior PENDING; lanzamiento automático y Gaming Mode pendientes de prueba con el perfil nuevo. Cerrar el juego y salir de cualquier terminal situada en el cartucho antes de desmontar desde Dolphin. No retirar si está ocupado. Expulsión integrada v0.5.1 y coexistencia con SteamMachine pendientes de validación.
