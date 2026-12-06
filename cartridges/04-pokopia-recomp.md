@@ -35,3 +35,8 @@
 
 * Requiere copia legal propia del juego en la versión compatible y **Proton Experimental** instalado en Steam.
 * La preparación inicial y la caché de shaders pueden llevar tiempo en el primer montaje.
+
+
+## Validación RCS-004 (Recompia 0.16.0)
+
+Etiqueta CART_POKOPIA, ext4, carpeta PokopiaRecomp-0.16.0, ejecutable nativo pkp y biblioteca libpkp_rt.so. Ejecución directa sin Proton, imagen, audio, mando, cierre y persistencia tras reinserción confirmados en Bazzite por el usuario. Detección automática confirmada con perfil PENDING. Integración v0.5.2 propuesta; lanzamiento automático y Gaming Mode pendientes. Directorio save/ presente; escritura efectiva y portabilidad entre equipos pendientes. Véase [guía actualizada](../docs/pokopia-recomp-bazzite.md).
